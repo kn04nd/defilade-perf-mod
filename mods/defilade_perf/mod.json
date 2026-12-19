@@ -1,0 +1,11 @@
+{
+  "id": "defilade_perf",
+  "name": "Defilade Perf (multi-core + faster battle)",
+  "short_name": "Perf",
+  "version": "1.0.0",
+  "author": "kn04nd",
+  "description": "Moves more of the battle onto every core and takes work off the thread that limits the frame rate, with the game's own results. On the process that runs the battle: the vehicles' drive on the worker pool (fixes 0.4, which ran it one vehicle at a time on the main thread), physics 30 -> 20 Hz in the split's battle while it cannot keep 30 Hz. In a window that shows a split battle: the window's crews keep to a third of the cores so the battle gets the rest, window physics at the 20 Hz snapshot rate. Everywhere: a faster trench/mine placement test (the same answers; removes the 0.1-0.6 s AI mine hitches of long RTS matches), faster smoke drawing (the same picture), faster machine-gun nest and outpost neighbour searches (the same decisions), adaptive cheaper limb animation in a split window short of frames (visual only), above-normal Windows priority and no power throttling. Every switch and a live status are in the mod's own floating PERF button and panel.",
+  "priority": 50,
+  "depends": [],
+  "entry": "main.gd"
+}
